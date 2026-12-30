@@ -3,6 +3,8 @@
 > 本表由云端 `publish_log` 汇总生成；每日巡检后同步更新。
 > `行业线`：`半导体` = 得创坤灵 · GCC Semicon 线；`病理` = 病理专用账号线（均计入外链发文工作量）。
 
+> 自 2026-12-30 起，每篇新发布文章在 [articles/](articles/) 同步保存正文归档，点击文章标题即可查看内容；历史文章仅保留标题与链接。
+
 | 日期 | 行业线 | 文章标题 | 发布平台与链接 |
 |---|---|---|---|
 | 2026-12-15 | 半导体 | ISO Class 1–2 Lithography Bays: What Cleanroom Design Actually Has to Get Right | Dev.to: https://dev.to/polaris-gcc/iso-class-1-2-lithography-bays-what-cleanroom-design-actually-has-to-get-right-5g2l<br>Medium: https://medium.com/p/5bee6d6faf14<br>Substack: https://gcctech.substack.com/p/iso-class-12-lithography-bays-what<br>WordPress.com: https://prefabcleanroom0.wordpress.com/2026/12/15/iso-class-1-2-lithography-bays-what-cleanroom-design-actually-has-to-get-right/ |
