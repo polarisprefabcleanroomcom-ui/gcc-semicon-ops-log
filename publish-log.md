@@ -7,6 +7,7 @@
 
 | 日期 | 行业线 | 文章标题 | 发布平台与链接 |
 |---|---|---|---|
+| 2026-12-30 | 半导体 | [ISO 5–8 Semiconductor Laboratory Cleanrooms: What Changes Between Classes and What It Costs](articles/2026-12-30_semiconductor_iso-5-8-laboratory-cleanrooms.md) | Dev.to: https://dev.to/polaris-gcc/iso-5-8-semiconductor-laboratory-cleanrooms-what-changes-between-classes-and-what-it-costs-5cn7 |
 | 2026-12-15 | 半导体 | ISO Class 1–2 Lithography Bays: What Cleanroom Design Actually Has to Get Right | Dev.to: https://dev.to/polaris-gcc/iso-class-1-2-lithography-bays-what-cleanroom-design-actually-has-to-get-right-5g2l<br>Medium: https://medium.com/p/5bee6d6faf14<br>Substack: https://gcctech.substack.com/p/iso-class-12-lithography-bays-what<br>WordPress.com: https://prefabcleanroom0.wordpress.com/2026/12/15/iso-class-1-2-lithography-bays-what-cleanroom-design-actually-has-to-get-right/ |
 | 2026-12-15 | 病理 | Negative Pressure in Pathology Labs: Getting BSL-2 Room Cascades Right | Dev.to: https://dev.to/polaris-patho/negative-pressure-in-pathology-labs-getting-bsl-2-room-cascades-right-1fei<br>Medium: https://medium.com/@polaris.patho/negative-pressure-in-pathology-labs-getting-bsl-2-room-cascades-right-4b7877c17334<br>Substack: https://polarispatho.substack.com/p/negative-pressure-in-pathology-labs<br>WordPress: https://polarispatho.wordpress.com/2026/12/15/negative-pressure-in-pathology-labs-getting-bsl-2-room-cascades-right/ |
 | 2026-12-11 | 病理 | Air Changes Per Hour in Pathology Laboratories: What the Numbers Actually Tell You | Write.as: https://write.as/qx6k1hlb9klu2 |
@@ -37,4 +38,4 @@
 | 2026-11-13 | 半导体 | How to Calculate Cleanroom Supply Airflow Requirements: A Practical Engineering Guide | Dev.to: https://dev.to/polaris-gcc/how-to-calculate-cleanroom-supply-airflow-requirements-a-practical-engineering-guide-eel |
 | 2026-11-12 | 半导体 | Cleanroom HVAC Zoning for Semiconductor Manufacturing Facilities: Airflow, Pressure Control, and HEPA Filtration | Medium: https://medium.com/@gcc_cleanroom/cleanroom-hvac-zoning-for-semiconductor-manufacturing-facilities-airflow-pressure-control-and-cd204fc3da96 |
 
-共 29 篇文章 / 52 条平台发布记录。
+共 30 篇文章 / 53 条平台发布记录。
