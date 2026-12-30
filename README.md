@@ -12,6 +12,7 @@
 |---|---|
 | [publish-log.md](publish-log.md) | 每日发文记录：日期、行业线、文章标题、各平台发布链接 |
 | [articles/](articles/) | 文章归档：每篇新发布文章保存一份正文与分发链接，便于查看内容走向与供领导审阅 |
+| [content-plan.md](content-plan.md) | 半导体线内容规划：4 个内容支柱、首批 6 选题、4 周排期、平台分工与官网锚文本映射 |
 | [platform-registry.md](platform-registry.md) | 外链平台注册情况：已注册账号矩阵、注册进度与拓展计划 |
 | [daily-2026-12-29.md](daily-2026-12-29.md) | 当日工作记录与待办 |
 | [publish_log.csv](publish_log.csv) | 发文记录原始数据（CSV，便于筛选统计） |
