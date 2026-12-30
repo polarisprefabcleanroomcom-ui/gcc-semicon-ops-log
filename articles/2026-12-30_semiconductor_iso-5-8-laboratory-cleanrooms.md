@@ -3,9 +3,9 @@
 - **标题**: ISO 5–8 Semiconductor Laboratory Cleanrooms: What Changes Between Classes and What It Costs
 - **行业线**: 半导体 (semiconductor)
 - **日期**: 2026-12-30
-- **状态**: 初稿（Draft，尚未发布；发布后补录平台链接并同步 publish-log.md）
+- **状态**: 已发布（Published 2026-12-30；主版首发 Dev.to）
 - **目标引流站点**: https://gccsemicon.com/
-- **各平台发布链接**: 待发布
+- **各平台发布链接**: Dev.to: https://dev.to/polaris-gcc/iso-5-8-semiconductor-laboratory-cleanrooms-what-changes-between-classes-and-what-it-costs-5cn7
 - **选题方向**: A 实验室洁净室 — ISO 5–8 分级、分区压差、成本拆解与分期投入
 - **目标关键词**: semiconductor laboratory cleanroom, ISO 5/7/8 cleanroom, cleanroom cost per m², semiconductor R&D lab design
 - **官网产品锚文本位置**: 第 6 节（bench batch wet station）+ 第 7 节（technical brief）+ Technical References
@@ -15,7 +15,7 @@
 
 # ISO 5–8 Semiconductor Laboratory Cleanrooms: What Changes Between Classes and What It Costs
 
-> Draft — not yet published. Do not add to publish-log.md until live on at least one platform.
+> Published on DEV Community (2026-12-30): https://dev.to/polaris-gcc/iso-5-8-semiconductor-laboratory-cleanrooms-what-changes-between-classes-and-what-it-costs-5cn7
 
 - **Industry line**: 半导体 (semiconductor)
 - **Prepared**: 2026-12-30
